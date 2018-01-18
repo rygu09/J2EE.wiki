@@ -1,7 +1,3 @@
-[有哪些值得推荐的JavaEE入门书籍与视频？](https://www.zhihu.com/question/53383571)
-
-[mybatis的一个网站](http://www.mybatis.org/mybatis-3/zh/java-api.html)
-
 ### JAVA岗位职责： 
 
 1、负责数据采集客户端功能开发、优化和维护（JavaGUI页面开发）
@@ -53,3 +49,26 @@ jquery知识；
 6、提供具体项目代表作； 
 
 7、具有良好的团队精神及合作意识。
+
+### IOS岗位职责： 
+
+1、负责开发基于ios的手机软件 
+
+2、负责对ios手机软件进行开发、升级、维护和优化； 
+
+3、编写和维护相关开发文档；  
+
+4、参与产品的系统分析，架构设计，模块编码；
+
+5、负责产品架构的改进及性能优化 ； 
+
+#### 岗位要求： 
+
+2、熟练掌握Objective-C，以及iOS SDK中UI、网络、数据库、XML/JSON解析等开发技巧 
+，熟悉Mac OS X、Xcode开发环境。
+
+3、熟练使用iOS的多个Framework，熟悉iOS流行的开源控件 
+
+4、对Socket通信、TCP/IP、http和https有一定理解 
+
+5、学习能力强，适应能力好；逻辑思维清晰，有良好的团队合作精神。
