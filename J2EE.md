@@ -1,3 +1,9 @@
+[Android答题APP的设计与实现](http://www.jb51.net/article/133009.htm)
+
+[Android实现简单的答题系统](http://www.jb51.net/article/133013.htm)
+
+[Android通过手势实现答题器翻页效果](http://www.jb51.net/article/83660.htm)
+
 ### JAVA岗位职责： 
 
 1、负责数据采集客户端功能开发、优化和维护（JavaGUI页面开发）
